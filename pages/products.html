@@ -16,7 +16,12 @@
             <li><a href="about.html">關於我們</a></li>
         </ul>
         <div class="user-actions">
-            <a href="cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+            <div class="user-actions">
+                <a href="pages/cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+                <a href="pages/login.html" id="login-btn">登入/註冊</a>
+                <a href="pages/profile.html" id="profile-btn" style="display:none;">會員中心</a>
+                <a href="#" id="logout-btn" onclick="logout()" style="display:none;">登出</a>
+            </div>
         </div>
     </nav>
 
