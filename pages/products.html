@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美味菜單 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/products.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.html">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.html">首頁</a></li>
+            <li><a href="products.html" class="active">美味菜單</a></li>
+            <li><a href="about.html">關於我們</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+        </div>
+    </nav>
+
+    <div class="container product-layout">
+        <aside class="sidebar">
+            <h3>商品分類</h3>
+            <ul id="category-list">
+                <li class="active" data-cat="all">全部商品</li>
+                <li data-cat="蛋餅類">蛋餅類</li>
+                <li data-cat="漢堡類">漢堡類</li>
+                <li data-cat="吐司類">吐司類</li>
+                <li data-cat="麵類">麵類</li>
+                <li data-cat="飲料類">飲料類</li>
+                <li data-cat="點心類">點心類</li>
+            </ul>
+        </aside>
+
+        <main class="product-content">
+            <h2 id="category-title">全部商品</h2>
+            <div class="grid" id="product-grid">
+                </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Chimo 早餐店點餐系統</p>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/specific/products.js"></script>
+</body>
+</html>

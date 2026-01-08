@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>會員中心 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/member.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.html">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.html">首頁</a></li>
+            <li><a href="products.html">美味菜單</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+            <a href="#" onclick="logout()">登出</a>
+        </div>
+    </nav>
+
+    <div class="container profile-layout">
+        <aside class="profile-sidebar">
+            <div class="avatar-circle">
+                <img src="../images/members/user.jpg" alt="User" onerror="this.src='https://via.placeholder.com/150'">
+            </div>
+            <h3 id="profile-name">載入中...</h3>
+            <p id="profile-email">loading...</p>
+        </aside>
+
+        <main class="profile-content">
+            <div class="section-card">
+                <h3>歷史消費紀錄</h3>
+                <div id="order-history-list">
+                    <p>尚無訂單資料。</p>
+                </div>
+            </div>
+
+            <div class="section-card" style="margin-top: 30px;">
+                <h3>我的評論紀錄</h3>
+                <div id="my-reviews-list">
+                    </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/specific/member.js"></script>
+</body>
+</html>

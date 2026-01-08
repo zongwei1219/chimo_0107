@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>會員註冊 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/member.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.html">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.html">首頁</a></li>
+        </ul>
+    </nav>
+
+    <div class="container auth-container">
+        <div class="auth-box">
+            <h2>註冊新帳號</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label>姓名</label>
+                    <input type="text" id="reg-name" required placeholder="您的暱稱">
+                </div>
+                <div class="form-group">
+                    <label>電子郵件</label>
+                    <input type="email" id="reg-email" required placeholder="user@example.com">
+                </div>
+                <div class="form-group">
+                    <label>設定密碼</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <div class="form-group">
+                    <label>確認密碼</label>
+                    <input type="password" id="reg-confirm" required>
+                </div>
+                <button type="submit" class="btn btn-block">註冊</button>
+            </form>
+            <p class="auth-footer">
+                已有帳號？ <a href="login.html">直接登入</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/specific/member.js"></script>
+</body>
+</html>

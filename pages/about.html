@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>關於我們 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.html">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.html">首頁</a></li>
+            <li><a href="products.html">美味菜單</a></li>
+            <li><a href="about.html" class="active">關於我們</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+            <a href="login.html" id="login-btn">登入/註冊</a>
+            <a href="profile.html" id="profile-btn" style="display:none;">會員中心</a>
+        </div>
+    </nav>
+
+    <div class="container about-container">
+        <section class="brand-story">
+            <h1>關於 Chimo 早餐</h1>
+            <p>Chimo 致力於提供最活力的早晨時光。我們堅持使用新鮮食材，搭配獨家研發的醬料，讓每一口都充滿驚喜。</p>
+        </section>
+
+        <section class="team-section">
+            <h2>開發團隊</h2>
+            <div class="team-grid">
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member1.jpg" alt="組員A" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>黃楙登</h3>
+                    <p class="role">分工比例：25%</p>
+                    <ul class="tasks">
+                        <li>期末專案主題發想與整體規劃</li>
+                        <li>網站整體架構設計</li>
+                        <li>首頁程式撰寫與版面整合</li>
+                        <li>專案進度內容統整</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>這次專案從主題發想到整體架構規劃，讓我第一次完整體會到一個網站從零開始的流程。透過使用 LocalStorage 模擬後端資料，也讓我更理解前後端資料串接的概念，對網站系統的整體運作有更清楚的認識。</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member2.jpg" alt="組員B" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>陳宗緯</h3>
+                    <p class="role">分工比例：25%</p>
+                    <ul class="tasks">
+                        <li>商品頁面功能規劃與程式撰寫</li>
+                        <li>商品資料呈現邏輯設計</li>
+                        <li>前端畫面互動效果調整</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>在撰寫商品頁面與購物車功能的過程中，深刻感受到 JavaScript 邏輯的重要性。尤其是在處理資料顯示與金額計算時，需要不斷測試與除錯，雖然花了不少時間，但也因此提升了我對程式邏輯的熟悉度。</p>
+                    </div>
+                </div>
+
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member3.jpg" alt="組員C" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>洪子雯</h3>
+                    <p class="role">分工比例：25%</p>
+                    <ul class="tasks">
+                        <li>購物流程與系統邏輯設計</li>
+                        <li>購物車相關功能程式規劃</li>
+                        <li>訂單流程之程式邏輯整理</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>負責購物流程與系統邏輯設計，讓我更清楚使用者操作順序與系統反應之間的關係。透過規劃購物車與訂單流程，我學會從使用者角度思考功能設計，對整體系統架構也有更完整的理解。</p>
+                    </div>
+                </div>
+                
+                <div class="member-card">
+                    <div class="member-img">
+                        <img src="../images/members/member4.jpg" alt="組員C" onerror="this.src='https://via.placeholder.com/150'">
+                    </div>
+                    <h3>徐婕瑄</h3>
+                    <p class="role">分工比例：25%</p>
+                    <ul class="tasks">
+                        <li>使用者操作流程與功能需求分析</li>
+                        <li>網站功能模組整理</li>
+                        <li>程式結構檢視與專案文件整理</li>
+                    </ul>
+                    <div class="reflection">
+                        <strong>心得：</strong>
+                        <p>在進行功能模組整理與程式結構檢視的過程中，讓我了解到專案文件與程式架構清楚的重要性。透過檢視整體流程與需求分析，也幫助團隊在開發過程中更有效率地溝通與分工。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2>店鋪位置</h2>
+            <p>地址：桃園市中壢區中北路200號 (中原大學)</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.249036734685!2d121.24076231500466!3d24.95763598399564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3468221447a0f021%3A0x2b86d2650bb8bcff!2z5Lit5Yf\_5aSn5a24!5e0!3m2!1szh-TW!2stw!4v1672323232323!5m2!1szh-TW!2stw" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

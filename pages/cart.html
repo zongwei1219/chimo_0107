@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的購物車 - Chimo 早餐店</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo"><a href="../index.html">Chimo Breakfast</a></div>
+        <ul class="menu">
+            <li><a href="../index.html">首頁</a></li>
+            <li><a href="products.html">美味菜單</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="profile.html" id="profile-btn" style="display:none;">會員中心</a>
+        </div>
+    </nav>
+
+    <div class="container cart-container">
+        <h2>您的購物清單</h2>
+        
+        <div id="cart-content">
+            <div class="cart-table-wrapper">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>商品資訊</th>
+                            <th>單價</th>
+                            <th>數量</th>
+                            <th>小計</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-list">
+                        </tbody>
+                </table>
+            </div>
+
+            <div class="cart-summary">
+                <h3>訂單摘要</h3>
+                <div class="summary-row">
+                    <span>共 <span id="total-items">0</span> 項商品</span>
+                </div>
+                <div class="summary-row total">
+                    <span>總金額</span>
+                    <span id="total-price">$0</span>
+                </div>
+                <button id="checkout-btn" class="btn btn-block">前往結帳</button>
+                <a href="products.html" class="continue-shopping">← 繼續購物</a>
+            </div>
+        </div>
+
+        <div id="empty-cart-msg" style="display: none; text-align: center; padding: 50px;">
+            <p>購物車是空的，肚子餓了嗎？</p>
+            <a href="products.html" class="btn" style="margin-top: 20px;">去點餐</a>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/specific/cart.js"></script>
+</body>
+</html>

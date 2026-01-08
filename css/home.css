@@ -1,0 +1,152 @@
+/* 檔案位置：css/home.css */
+
+/* --- 輪播牆容器 --- */
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 380px; /* 原本 450px → 調小，避免圖片被過度放大而變糊 */
+    overflow: hidden;
+    background-color: #ddd; /* 圖片載入前的背景色 */
+}
+
+/* 輪播軌道 */
+.carousel-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* 單張幻燈片 */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0; /* 預設隱藏 */
+    transition: opacity 0.8s ease-in-out; /* 淡入淡出效果 */
+    /* ❌ 移除 flex 置中，避免圖片被瀏覽器二次縮放而變糊 */
+}
+
+/* 啟用的幻燈片 */
+.slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+/* 幻燈片圖片 */
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 填滿容器但不變形（裁切顯示） */
+}
+
+/* 幻燈片文字標題 (選用) */
+.slide-caption {
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    z-index: 2;
+}
+
+/* --- 左右控制按鈕 --- */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.3s;
+}
+.carousel-btn:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+.prev-btn {
+    left: 10px;
+}
+.next-btn {
+    right: 10px;
+}
+
+/* --- 指示點 --- */
+.carousel-indicators {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+}
+.indicator {
+    width: 12px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.indicator.active {
+    background: white;
+}
+
+/* --- 熱門商品區 --- */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 2rem;
+    color: var(--secondary-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding-bottom: 40px;
+    max-width: 1000px; /* 可選，限制最大寬度 */
+    margin: 0 auto; /* 用 margin 置中整個 grid */
+}
+
+
+.product-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .info {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+}
+.product-card .price {
+    color: var(--danger);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+

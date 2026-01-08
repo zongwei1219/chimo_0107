@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chimo 其摩早餐店 - 首頁</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="logo">Chimo Breakfast</div>
+        <ul class="menu">
+            <li><a href="index.html" class="active">首頁</a></li>
+            <li><a href="pages/products.html">美味菜單</a></li>
+            <li><a href="pages/about.html">關於我們</a></li>
+        </ul>
+        <div class="user-actions">
+            <a href="pages/cart.html" class="cart-btn">購物車 (<span id="cart-count">0</span>)</a>
+            <a href="pages/login.html" id="login-btn">登入/註冊</a>
+            <a href="pages/profile.html" id="profile-btn" style="display:none;">會員中心</a>
+            <a href="#" id="logout-btn" onclick="logout()" style="display:none;">登出</a>
+        </div>
+    </nav>
+
+    <header class="hero-carousel">
+        <div class="carousel-container" id="carousel-track">
+            </div>
+        
+        <button class="carousel-btn prev-btn">❮</button>
+        <button class="carousel-btn next-btn">❯</button>
+        
+        <div class="carousel-indicators" id="carousel-indicators"></div>
+    </header>
+
+    <section class="container featured-products">
+        <h2 class="section-title">熱門推薦</h2>
+        <div class="product-grid" id="featured-grid">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chimo 早餐店點餐系統 | 多媒體期末專案 (二甲)</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/specific/home.js"></script>
+</body>
+</html>

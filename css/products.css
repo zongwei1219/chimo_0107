@@ -1,0 +1,153 @@
+/* 檔案位置：css/products.css */
+
+.product-layout {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* --- 側邊欄 --- */
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+}
+.sidebar h3 {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-color);
+}
+.sidebar ul li {
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+.sidebar ul li:hover { background-color: #eee; }
+.sidebar ul li.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* --- 商品網格 --- */
+.product-content { flex: 1; }
+.product-content h2 { margin-bottom: 20px; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* --- 商品卡片 (共用於列表與相關商品) --- */
+.product-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.product-card .card-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.product-card h4 { margin-bottom: 10px; font-size: 1.1rem; }
+.product-card .price {
+    color: var(--danger);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+.product-card .rating {
+    color: #f1c40f;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+.product-card .btn-detail {
+    margin-top: auto; /* 推到底部 */
+    text-align: center;
+    background: var(--secondary-color);
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+.product-card .btn-detail:hover { background: #34495e; }
+
+/* =========================================
+   強制排版修正 (Force Layout Fix)
+   ========================================= */
+
+/* 1. 修正商品列表：確保卡片並排，填滿右側空間 */
+.grid, .product-grid, #product-grid, #featured-grid {
+    display: grid !important; /* 強制使用網格 */
+    /* 關鍵：設定卡片最小寬度 250px，空間夠就自動往右排 */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)) !important;
+    gap: 30px;
+    width: 100%;
+}
+
+/* 2. 修正菜單頁面結構：確保右側內容區 (Main) 會自動撐滿剩餘空間 */
+.layout-products, .product-layout {
+    display: flex !important;
+    flex-wrap: nowrap; /* 不換行，左邊選單，右邊商品 */
+    gap: 30px;
+    align-items: flex-start; /* 靠上對齊 */
+}
+
+.product-content, .product-list {
+    flex: 1; /* 關鍵：讓商品列表區佔用所有剩下的寬度 */
+    width: 0; /* 防止被內容撐爆，讓 Grid 正常運作 */
+    min-width: 0;
+}
+
+/* 3. 修正商品詳細頁：讓它變寬，不要擠在中間 */
+.detail-container {
+    display: flex !important;
+    flex-direction: row; /* 左右排列 */
+    width: 100%;
+    max-width: 100%; /* 移除寬度限制 */
+    gap: 50px; /* 拉大圖片與文字的間距 */
+    align-items: flex-start;
+}
+
+.detail-img {
+    flex: 1; /* 圖片佔一半 */
+}
+
+.detail-info {
+    flex: 1; /* 文字佔一半 */
+    padding-top: 10px;
+}
+
+/* 4. 確保全域容器夠寬 */
+.container {
+    max-width: 1200px !important; /* 設定最大寬度，避免在大螢幕太窄 */
+    width: 90%; /* 在小螢幕時保留邊距 */
+    margin: 0 auto;
+}
+
+/* 5. 針對手機版的修正 (當螢幕小於 768px 時變回直排) */
+@media (max-width: 768px) {
+    .layout-products, .product-layout, .detail-container {
+        flex-direction: column !important;
+    }
+    .sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
