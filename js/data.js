@@ -8,7 +8,7 @@ const defaultProducts = [
         category: "蛋餅類",
         price: 45,
         image: "../images/products/p1.jpg", // 內頁引用路徑
-        description: "酥脆餅皮搭配獨家特調醬料，Chimo 早餐店的人氣王。",
+        description: "外皮煎到金黃微酥，裡面是滑嫩蛋香，一口咬下去就是熟悉又安心的早餐味。不管是趕上課、趕上班，還是只想好好吃頓早餐，這份蛋餅都能讓你從第一口就「其摩子真好」。簡單，但永遠不會膩，是每天都能點的招牌王者。",
         rating: 4.8,
         reviews: [
             { user: "小明", text: "皮很脆，好吃！", score: 5 },
@@ -21,7 +21,7 @@ const defaultProducts = [
         category: "漢堡類",
         price: 65,
         image: "../images/products/p2.jpg",
-        description: "厚實多汁的豬肉排，早晨能量的來源。",
+        description: "香煎豬肉排搭配鬆軟滿福堡麵包，肉汁被牢牢鎖在裡面，每一口都很有存在感。鹹香不膩、份量剛好，早上想吃得有飽足感，選它準沒錯。經典就是：不用花俏，也能一直被記住。",
         rating: 4.5,
         reviews: []
     },
@@ -31,7 +31,7 @@ const defaultProducts = [
         category: "吐司類",
         price: 55,
         image: "../images/products/p3.jpg",
-        description: "四層豐富口感，生菜、火腿、蛋一次滿足。",
+        description: "火腿、蛋、生菜層層堆疊，口感豐富到每一口都不一樣。不只是「吃飽」，而是「吃得很滿足」。選擇困難症的救星，因為你想要的，它幾乎都幫你準備好了。",
         rating: 4.2,
         reviews: []
     },
@@ -41,7 +41,7 @@ const defaultProducts = [
         category: "飲料類",
         price: 25,
         image: "../images/products/p4.jpg",
-        description: "早餐店傳說中的通暢神器，甜度適中。",
+        description: "冰涼順口、奶香濃郁，是早餐店必點的靈魂飲料。喝一口醒腦，喝兩口醒胃，喝到最後你懂的😉早上還在放空嗎？這杯會把你拉回現實。",
         rating: 5.0,
         reviews: []
     },
@@ -51,7 +51,7 @@ const defaultProducts = [
         category: "麵類",
         price: 70,
         image: "../images/products/p5.jpg",
-        description: "香辣黑胡椒醬汁濃郁，加上半熟蛋是絕配。",
+        description: "鐵板滋滋作響，黑胡椒香氣直接衝上來。麵條Q彈、醬汁濃郁，鹹香中帶點微辣，超級開胃。不管是早餐還是早午餐，想吃點重口味的時候，點它就對了。",
         rating: 4.6,
         reviews: []
     },
@@ -61,7 +61,7 @@ const defaultProducts = [
         category: "點心類",
         price: 35,
         image: "../images/products/p6.jpg",
-        description: "外酥內軟的經典蘿蔔糕，搭配蒜醬或醬油膏更對味。",
+        description: "外皮煎到金黃酥脆，裡面卻是軟嫩綿密。蘿蔔的清甜在嘴裡慢慢散開，越吃越順口。看似低調，但常常是被秒殺的隱藏人氣王。",
         rating: 4.4,
         reviews: []
     },
@@ -71,7 +71,7 @@ const defaultProducts = [
         category: "吐司類",
         price: 35,
         image: "../images/products/p7.jpg",
-        description: "香濃巧克力抹醬搭配烤吐司，甜而不膩，早餐下午茶都適合。",
+        description: "吐司烤得剛剛好，抹上濃郁巧克力醬，一入口就是幸福感爆擊。甜而不膩，是早餐、點心、心情不好時的最佳夥伴。就算什麼都不想吃，看到它還是會忍不住點下去。",
         rating: 4.3,
         reviews: []
     }
